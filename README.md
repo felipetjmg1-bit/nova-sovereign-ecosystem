@@ -81,3 +81,8 @@ Leia `SECURITY.md` e `docs/SECURITY_MODEL.md`. Vulnerabilidades devem ser report
 ## Licença
 
 MIT. Consulte `LICENSE`.
+
+
+## Publicação do site
+
+Consulte o [guia de configuração inicial do GitHub Pages](docs/GITHUB-PAGES-SETUP.md) antes da primeira implantação.
