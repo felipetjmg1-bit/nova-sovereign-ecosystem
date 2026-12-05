@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+<title id="title">NOVA</title><desc id="desc">Símbolo geométrico em gradiente azul e violeta com o nome NOVA.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect width="720" height="220" rx="28" fill="#080d1b"/>
+<path d="M48 164V56h31l72 67V56h34v108h-30L82 96v68z" fill="url(#g)"/>
+<path d="M205 56h34v108h-34z" fill="#fff" opacity=".08"/>
+<text x="230" y="133" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="800" letter-spacing="8" fill="#f8fafc">NOVA</text>
+<text x="238" y="174" font-family="Inter,Arial,sans-serif" font-size="19" letter-spacing="5" fill="#67e8f9">SOVEREIGN DIGITAL ECOSYSTEM</text>
+</svg>
