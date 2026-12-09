@@ -81,3 +81,7 @@ Leia `SECURITY.md` e `docs/SECURITY_MODEL.md`. Vulnerabilidades devem ser report
 ## Licença
 
 MIT. Consulte `LICENSE`.
+
+## Engenharia e manutenção
+
+Consulte o [baseline de engenharia](docs/ENGINEERING_BASELINE.md) para maturidade observada, arquitetura verificável, plano de validação, segurança e critérios de release.
